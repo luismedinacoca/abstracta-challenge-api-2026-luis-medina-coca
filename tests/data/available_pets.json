@@ -1,0 +1,88 @@
+[
+  {
+    "id": 8002,
+    "category": {
+      "id": 1,
+      "name": "dogs"
+    },
+    "name": "Zeus",
+    "photoUrls": [
+      "https://example.com/zeus.jpg",
+      "https://example.com/zeus-training.jpg"
+    ],
+    "tags": [
+      {
+        "id": 201,
+        "name": "german-shepherd"
+      },
+      {
+        "id": 202,
+        "name": "protection-program"
+      },
+      {
+        "id": 203,
+        "name": "advanced-training"
+      },
+      {
+        "id": 204,
+        "name": "show-ready"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 500001,
+    "name": "Buddy",
+    "photoUrls": [],
+    "tags": [],
+    "status": "available"
+  },
+  {
+    "id": 357452,
+    "name": "Charlie",
+    "photoUrls": [],
+    "tags": [],
+    "status": "available"
+  },
+  {
+    "id": 72638067,
+    "category": {
+      "id": 61967468,
+      "name": "Duis eiusmod non voluptat"
+    },
+    "name": "doggie",
+    "photoUrls": [
+      "deserunt Duis qui",
+      "dolor in voluptate"
+    ],
+    "tags": [
+      {
+        "id": -36386852,
+        "name": "e"
+      },
+      {
+        "id": 77359864,
+        "name": "velit"
+      }
+    ],
+    "status": "available"
+  },
+  {
+    "id": 1772066700789,
+    "category": {
+      "id": 0,
+      "name": "string"
+    },
+    "name": "TestPet_available_3",
+    "photoUrls": [
+      "https://placeholrder.com/photo.jpg"
+    ],
+    "tags": [
+      {
+        "id": 0,
+        "name": "string"
+      }
+    ],
+    "status": "available"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "name": "abstracta-challenge-api-2026-luis-medina-coca",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:available-pets": "npx playwright test tests/03_get_available_pets.spec.ts tests/04_post_available_pets.spec.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0"
+  }
+}
